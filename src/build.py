@@ -40,6 +40,8 @@ PAGES = [
 
 # 뉴스 기사 페이지 (메뉴에는 나오지 않음): 파일, 제목, 설명
 NEWS = [
+    ("news-creator-media-2026", "방미통위, 크리에이터미디어 육성 성과 공유…우수기업·유공자 시상 | 스테가비전",
+     "스테가비전이 2026 크리에이터미디어 지원사업 성과공유회에서 방송미디어통신위원장상을 받았습니다."),
     ("news-yunicorn-esg-2024", "영남대 창업지원단, 제2회 2024년 YUnicorn ESG창업경진대회 개최 | 스테가비전",
      "스테가비전이 제2회 2024년 YUnicorn ESG창업경진대회에서 예비창업자 트랙 대상을 받았습니다."),
     ("privacy", "개인정보처리방침 | 스테가비전", "스테가비전 홈페이지의 개인정보 처리 항목과 이용 목적 안내입니다."),
@@ -57,6 +59,8 @@ PAGES_EN = [
      "Interested in StegaVision's AI-based visual security technology? We welcome inquiries about technical cooperation, partnerships and product authentication solutions."),
 ]
 NEWS_EN = [
+    ("news-creator-media-2026", "StegaVision Receives the Chairman's Award for Creator Media | StegaVision",
+     "StegaVision received the Chairman's Award at the 2026 Creator Media Support Program results-sharing event."),
     ("news-yunicorn-esg-2024", "Grand Prize at the 2nd YUnicorn ESG Startup Competition | StegaVision",
      "StegaVision won the Grand Prize in the pre-founder track at the 2nd YUnicorn ESG Startup Competition 2024."),
     ("privacy", "Privacy Policy | StegaVision", "What personal information the StegaVision website handles and why."),
