@@ -30,7 +30,7 @@ PAGES = [
     # 파일, 메뉴 이름, 제목, 설명
     ("home", "홈", "스테가비전 ㅣ 디지털 인증의 새로운 기준",
      "스테가비전은 AI 기반 Invisible Steganography 인증 기술로 보이지 않는 보안을 선도하는 기업입니다."),
-    ("about-stegavision", "회사소개", "회사소개 | 스테가비전 - 보이지 않는 보안을 설계하다",
+    ("about-stegavision", "회사소개", "회사소개 | 스테가비전",
      "스테가비전은 AI 기반 영상보안 기술을 연구하는 전문기업으로, Invisible Steganography 기술을 통해 영상 속 데이터의 진위와 보안을 지키는 새로운 표준을 제시합니다."),
     ("service", "서비스 안내", "서비스 안내 | 스테가비전 Invisible Watermark & 정품인증 솔루션",
      "AI 워터마크, 영상 데이터 보안, 정품인증 라벨 등 스테가비전의 핵심 기술 서비스를 소개합니다. 산업·의료·콘텐츠·국방 분야에 적용 가능한 AI 보안 솔루션을 만나보세요."),
@@ -53,7 +53,7 @@ NEWS = [
 PAGES_EN = [
     ("home", "Home", "StegaVision | A New Standard for Digital Authentication",
      "StegaVision leads invisible security with AI-based Invisible Steganography authentication technology."),
-    ("about-stegavision", "About", "About | StegaVision - Designing Invisible Security",
+    ("about-stegavision", "About", "About | StegaVision",
      "StegaVision researches AI-based visual security and uses Invisible Steganography to protect the authenticity and security of data inside images and video."),
     ("service", "Service", "Service | StegaVision Invisible Watermark & Product Authentication",
      "AI watermarking, video data security and product authentication labels: the core technology services of StegaVision."),
